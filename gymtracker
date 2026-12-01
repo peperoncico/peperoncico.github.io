@@ -1,6 +1,3 @@
-# peperoncico.github.io
-
-<!DOCTYPE html>
 <html lang="it" class="dark">
 <head>
     <meta charset="UTF-8">
